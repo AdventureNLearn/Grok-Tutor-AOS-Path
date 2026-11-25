@@ -139,7 +139,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </Link>
             <a
               className="hover:text-fg transition-colors"
-              href={AOS_SOURCE.url}
+              href={AOS_SOURCE.pathRepoUrl}
               target="_blank"
               rel="noreferrer"
             >

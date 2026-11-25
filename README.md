@@ -64,8 +64,8 @@ src/
 
 | Resource | URL |
 |----------|-----|
-| Adventure OS (AOS-v3---LPIN) | https://github.com/AdventureNLearn/AOS-v3---LPIN |
-| AOS Public | https://github.com/AdventureNLearn/AOS-Public |
+| Adventure OS (AOS-v3---LPIN, archived) | https://github.com/AdventureNLearn/AOS-v3---LPIN |
+| AOS Public (archived) | https://github.com/AdventureNLearn/AOS-Public |
 | LPINv3 | https://github.com/AdventureNLearn/LPINv3 |
 | Earlier Grok Tutor (reference only) | https://groktutor.grok.me/ |
 | Archived docs-only path | https://github.com/AdventureNLearn/Grok-Tutor-AOS-Path-Archive |
