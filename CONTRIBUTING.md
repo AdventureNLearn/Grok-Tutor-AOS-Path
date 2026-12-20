@@ -18,3 +18,7 @@ npm run typecheck
 ```
 
 Open a PR against `main` with a short description of the learning improvement.
+
+## Licensing boundaries
+
+MITNC-1.0 applies only to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Educational lessons, imported thinking tools, contributor-owned material, upstream licenses, dependencies, third-party notices and previously granted MIT rights retain their existing terms. Confidential material and learner data are excluded. Existing educational safety, privacy and governance safeguards remain unchanged.

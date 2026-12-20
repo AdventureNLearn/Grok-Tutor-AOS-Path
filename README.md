@@ -82,7 +82,9 @@ On Grok.me (SuperGrok), open **Get your own** in the live app or use the build p
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0); retained MIT grants: [LICENSE](LICENSE).
+
+MITNC-1.0 applies only to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Educational lessons, imported thinking tools, contributor-owned material, upstream licenses, dependencies, third-party notices and previously granted MIT rights retain their existing terms. Confidential material and learner data are excluded. Existing educational safety, privacy and governance safeguards remain unchanged.
 
 ## Changelog note
 
